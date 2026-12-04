@@ -55,13 +55,19 @@ level: high
 | Project | What it is |
 | :-- | :-- |
 | 🐦 [**BlueBird**](https://github.com/0x107u5/BlueBird) | Blue Team knowledge base in Portuguese: practical notes on SIEM, logs and networking, plus a blog with writeups. |
-| 🐤 [**Canário**](https://github.com/0x107u5/canario) | Scanner that watches your dependency chain and warns when vulnerable libraries show up. |
 | 💾 [**mbr_parser**](https://github.com/0x107u5/mbr_parser) | Python parser for the Master Boot Record: bootloader and partition table. |
 | 🔎 [**web_site_framework_discover**](https://github.com/0x107u5/web_site_framework_discover) | Identifies a website's framework from its favicon hash. |
 
 ---
 
 ### 🔧 Tech & tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google%20SecOps-SIEM-3b76c6?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google SecOps SIEM"/>
+  <img src="https://img.shields.io/badge/Google%20SecOps-SOAR-3b76c6?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google SecOps SOAR"/>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,bash,linux,cs,dotnet,docker,aws,azure,gcp,git,github,postman&perline=12" alt="Tech stack"/>
