@@ -1,98 +1,81 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=3b76c6&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3b76c6&height=120&section=header"/>
 
+<h1 align="center">Hey, I'm Gabriel 👋</h1>
 
-<h1 align="center"> Hey there! Call me Gabriel 😊</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B76C6&center=true&vCenter=true&width=500&lines=SIEM+Engineer;Detection+Engineering;Threat+Hunting;CTF+Player" alt="Typing SVG" />
+  </a>
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?size=26font=Fira+Code&duration=3000&pause=1000&width=463&height=68&color=3b76c6&random=true&width=435&lines=CTF+Player;Cybersecurity+Enthusiast;love+solving+problems." alt="Typing SVG" /></a>
+<p align="center">
+  Blue teamer from Brazil 🇧🇷 · a.k.a. <b>Lotus</b><br>
+  I turn logs into detections and write about defense in Portuguese.
+</p>
 
-```python
-#!/usr/bin/python
-# -*- coding: utf-8 -*-
+<p align="center">
+  <a href="https://0x107u5.github.io/BlueBird/"><img src="https://img.shields.io/badge/BlueBird-knowledge%20base-3b76c6?style=for-the-badge&logo=materialformkdocs&logoColor=white" alt="BlueBird"/></a>
+  <a href="https://0x107u5.github.io/BlueBird/blog/"><img src="https://img.shields.io/badge/Blog-read-3b76c6?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
+</p>
 
+---
 
-class Main:
+### 🛡️ `whoami`
 
-    def __init__(self):
-        self.name = "Gabriel Marchi"
-        self.alias = "Lotus"
-        self.role = ["SIEM engineer"]
-        self.language_spoken = ["pt_BR", "en_US"]
-        self.assignments = [
-                "Threat hunting",
-                "Create use cases",
-                "Develop scripts",
-                "Tune SIEM alerts",
-                "Analyze logs",
-                "Investigate incidents"
-                ]
-
-    def say_hi(self):
-        print("Thanks for dropping by, hope you find some of my work interesting.")
-
-    def show_assignments(self):
-        print(f"\nAssignments of {self.name} ({', '.join(self.role)}):\n")
-        for i, assignment in enumerate(self.assignments, 1):
-            print(f"{i}. {assignment}")
-me = Main()
-me.say_hi()
-me.show_assignments()
+```yaml
+title: Gabriel Marchi
+id: lotus-0x107u5
+status: stable
+description: SIEM engineer who enjoys building detections and breaking CTFs
+author: Gabriel "Lotus" Marchi
+logsource:
+    product: siem
+    service: blue-team
+detection:
+    daily_work:
+        - threat hunting
+        - writing detection use cases
+        - tuning SIEM alerts
+        - log analysis
+        - incident investigation
+        - automation scripts
+    languages:
+        - pt_BR
+        - en_US
+    condition: daily_work
+falsepositives:
+    - Coffee breaks ☕
+level: high
 ```
 
-<h2 align="center">📔 Latest Blog posts</h2>
-<!-- BLOG-POST-LIST:START -->
-- It's coming
-<!-- BLOG-POST-LIST:END -->
+---
 
+### 🚀 Featured projects
 
-<div style="display: flex;">
-    
-    
-</div>
+| Project | What it is |
+| :-- | :-- |
+| 🐦 [**BlueBird**](https://github.com/0x107u5/BlueBird) | Blue Team knowledge base in Portuguese: practical notes on SIEM, logs and networking, plus a blog with writeups. |
+| 🐤 [**Canário**](https://github.com/0x107u5/canario) | Scanner that watches your dependency chain and warns when vulnerable libraries show up. |
+| 💾 [**mbr_parser**](https://github.com/0x107u5/mbr_parser) | Python parser for the Master Boot Record: bootloader and partition table. |
+| 🔎 [**web_site_framework_discover**](https://github.com/0x107u5/web_site_framework_discover) | Identifies a website's framework from its favicon hash. |
 
-<h2 align="center">🔧 Technologies & Tools</h2>
+---
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>C#
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dotnet" width="65" height="65"/><br>dotnet
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>AWS
-      </td>
-      <td align="center" width="96">
-          <img src="https://skillicons.dev/icons?i=postman" width="48" height="48"/><br>Postman
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=azure" width="48" height="48"/><br>Azure
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>Docker
-      </td>
-      <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=bash" width="65" height="65"/><br>Bash
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>Python
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="48" height="48"/><br>Rest API
-      </td>
-      <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" width="65" height="65"/><br>GitHub
-    </tr>
-  </table>
-</div>
+### 🔧 Tech & tools
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,cs,dotnet,docker,aws,azure,gcp,git,github,postman&perline=12" alt="Tech stack"/>
+</p>
 
+---
 
-</br>
-</br>
+### 📊 Stats
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=0x107u5&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3b76c6&icon_color=3b76c6&text_color=c9d1d9" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x107u5&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b76c6&text_color=c9d1d9" alt="Top languages"/>
+</p>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=3b76c6&height=120&section=footer"/>
+<p align="center"><i>Thanks for dropping by, hope you find something useful here.</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=3b76c6&height=120&section=footer"/>
